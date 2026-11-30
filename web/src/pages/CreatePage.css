@@ -3,7 +3,7 @@
   min-height: 100%;
   background: #faf7f0;
   color: #29473d;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 12px;
 }
 .routine-builder input, .routine-builder textarea, .routine-builder select, .routine-builder button { font: inherit; }
@@ -68,7 +68,7 @@
   margin-bottom: 9px;
 }
 .builder-heading h1 {
-  font: 400 29px/1.1 Georgia, "Times New Roman", serif;
+  font: 400 29px/1.1 Cambria, Georgia, 'Times New Roman', serif;
   letter-spacing: -.025em;
   color: #214d3c;
 }
@@ -145,7 +145,7 @@ select.builder-field { padding-right: 25px; }
   margin-top: 17px;
   margin-bottom: 12px;
 }
-.builder-step-header h2 { font: 400 23px Georgia, "Times New Roman", serif; color: #234d3f; }
+.builder-step-header h2 { font: 400 23px Cambria, Georgia, 'Times New Roman', serif; color: #234d3f; }
 .builder-step-header span { color: #829188; font-size: 11px; white-space: nowrap; }
 .builder-step-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .builder-step {
@@ -218,7 +218,7 @@ select.builder-field { padding-right: 25px; }
   background: #f5f2e9;
   border-radius: 12px;
 }
-.builder-panel h3 { color: #244c3b; font: 400 19px Georgia, serif; }
+.builder-panel h3 { color: #244c3b; font: 400 19px Cambria, Georgia, 'Times New Roman', serif; }
 .builder-panel-primary, .builder-panel-actions button:first-child {
   margin-top: 10px;
   min-height: 42px;
@@ -251,7 +251,7 @@ select.builder-field { padding-right: 25px; }
   line-height: 1.4;
   margin-top: 12px;
 }
-.builder-tip span { display: inline-grid; place-items: center; flex-shrink: 0; width: 15px; height: 15px; border: 1.5px solid #c9a45c; border-radius: 50%; font: 700 10px/1 Georgia,serif; color: #c9a45c; }
+.builder-tip span { display: inline-grid; place-items: center; flex-shrink: 0; width: 15px; height: 15px; border: 1.5px solid #c9a45c; border-radius: 50%; font: 700 10px/1 Cambria, Georgia, 'Times New Roman', serif; color: #c9a45c; }
 .builder-footer { margin-top: 13px; padding-top: 14px; border-top: 1px solid #e0ddd1; }
 .builder-primary-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .builder-primary-actions button {
@@ -321,7 +321,7 @@ select.builder-field { padding-right: 25px; }
 }
 .builder-picker-top { display: flex; align-items: start; justify-content: space-between; gap: 12px; }
 .builder-picker-top .builder-eyebrow { margin-bottom: 5px; }
-.builder-picker-top h3 { font: 400 25px/1.15 Georgia, serif; color: #214d3c; }
+.builder-picker-top h3 { font: 400 25px/1.15 Cambria, Georgia, 'Times New Roman', serif; color: #214d3c; }
 .builder-picker-close {
   flex: 0 0 44px;
   min-width: 44px;
@@ -360,7 +360,7 @@ select.builder-field { padding-right: 25px; }
   border-radius: 12px;
   background: #fffdf7;
 }
-.builder-picker-result h4 { color: #254d3d; font: 400 17px/1.2 Georgia, serif; }
+.builder-picker-result h4 { color: #254d3d; font: 400 17px/1.2 Cambria, Georgia, 'Times New Roman', serif; }
 .builder-picker-result p { margin: 5px 0; color: #576e5e; font-size: 11px; line-height: 1.45; }
 .builder-picker-result span { color: #879588; font-size: 10px; }
 .builder-picker-result button {
@@ -385,7 +385,7 @@ select.builder-field { padding-right: 25px; }
   border: 1px solid #c9d7c8;
   background: #edf2e9;
 }
-.builder-picker-confirm h4 { font: 400 18px/1.2 Georgia, serif; }
+.builder-picker-confirm h4 { font: 400 18px/1.2 Cambria, Georgia, 'Times New Roman', serif; }
 .builder-picker-confirm ol { margin: 7px 0; padding-left: 23px; font-size: 11px; color: #375647; }
 .builder-picker-confirm li { padding: 3px 0; }
 .builder-picker-confirm li span { float: right; color: #647b6b; margin-left: 8px; }

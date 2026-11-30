@@ -98,7 +98,7 @@
   background: transparent;
   color: var(--demo-green);
   text-align: center;
-  font: 700 13px/1.1 system-ui,sans-serif;
+  font: 700 13px/1.1 Arial, Helvetica, sans-serif;
 }
 .practice-demo-refresh .practice-demo-input-stepper input::-webkit-inner-spin-button {
   display: none;
@@ -120,7 +120,7 @@
   border-bottom: 1px solid #d6d3c7;
   background: #fffaf0;
   color: #184e3e;
-  font: 700 16px/.8 system-ui,sans-serif;
+  font: 700 16px/.8 Arial, Helvetica, sans-serif;
 }
 .practice-demo-refresh .practice-demo-updown button:last-child { border-bottom: 0; }
 .practice-demo-refresh .practice-demo-instrument select {
@@ -134,7 +134,7 @@
   background: #f8f5ed;
   color: var(--demo-green);
   text-align: center;
-  font: 700 10px system-ui,sans-serif;
+  font: 700 10px Arial, Helvetica, sans-serif;
 }
 .practice-demo-refresh .practice-demo-original {
   min-width: 0;
@@ -146,7 +146,7 @@
   color: var(--demo-green);
   text-decoration: underline;
   text-underline-offset: 3px;
-  font: 700 10px/1 system-ui,sans-serif;
+  font: 700 10px/1 Arial, Helvetica, sans-serif;
 }
 .practice-demo-refresh .practice-demo-audio-note {
   margin: 6px 2px 0;
@@ -166,7 +166,7 @@
 }
 .practice-demo-refresh .practice-demo-loop-title {
   color: var(--demo-green);
-  font: 700 14px/1.2 system-ui,sans-serif;
+  font: 700 14px/1.2 Arial, Helvetica, sans-serif;
 }
 .practice-demo-refresh .practice-demo-loop-items {
   display: grid;
@@ -186,7 +186,7 @@
   padding: 2px;
   background: #fffdf6;
   color: var(--demo-green);
-  font: 700 11px system-ui,sans-serif;
+  font: 700 11px Arial, Helvetica, sans-serif;
 }
 .practice-demo-refresh .practice-demo-loop-part.selected > span:first-child {
   background: #22543f;
@@ -209,14 +209,14 @@
   background: #f7f6ef;
   border: 1px solid #e0e5d8;
   border-radius: 7px;
-  font: 700 10px system-ui,sans-serif;
+  font: 700 10px Arial, Helvetica, sans-serif;
 }
 .practice-demo-refresh .practice-demo-count b { font: inherit; }
 .practice-demo-refresh .practice-demo-count i {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  font: 700 12px/.9 system-ui,sans-serif;
+  font: 700 12px/.9 Arial, Helvetica, sans-serif;
   font-style: normal;
 }
 .practice-demo-refresh .practice-demo-count em { font: inherit; font-style: normal; }
@@ -228,7 +228,7 @@
   border-radius: 10px;
   background: #f4f9ef;
   color: var(--demo-green);
-  font: 700 12px system-ui,sans-serif;
+  font: 700 12px Arial, Helvetica, sans-serif;
 }
 .practice-demo-refresh .practice-utility-row.practice-demo-tools {
   display: grid;
@@ -301,7 +301,7 @@
   border-radius: 12px;
   background: #eef3e9;
   color: #476756;
-  font: 700 9px system-ui,sans-serif;
+  font: 700 9px Arial, Helvetica, sans-serif;
 }
 .practice-demo-refresh .practice-demo-switch-knob {
   flex: none;
@@ -360,7 +360,7 @@
   background: #1e563e;
   color: #fffaf2;
   text-decoration: none;
-  font: 700 12px/1.2 Georgia,serif;
+  font: 700 12px/1.2 Cambria, Georgia, 'Times New Roman', serif;
   white-space: nowrap;
 }
 .practice-demo-refresh .practice-demo-session-actions .practice-finish-action span { margin-right: 2px; }
@@ -417,7 +417,7 @@
   min-height: 29px; padding: 3px 6px;
   border: 1px solid #b7cbbb; border-radius: 9px;
   background: #f4f7ed; color: #285540;
-  font: 700 8px/1.1 system-ui, sans-serif;
+  font: 700 8px/1.1 Arial, Helvetica, sans-serif;
   cursor: pointer;
 }
 .practice-demo-refresh .practice-demo-measure-toggle > span:first-child { max-width: 55px; }
@@ -440,14 +440,14 @@
 .practice-demo-refresh .practice-chart-scroll.practice-chart-all.practice-show-measure-numbers .chord-grid.practice-sheet .measure-num {
   display: block; position: absolute; z-index: 1;
   top: 1px; right: 3px; left: auto;
-  color: #7c8a7d; font: 600 7.5px/1.1 system-ui,sans-serif;
+  color: #7c8a7d; font: 600 7.5px/1.1 Arial, Helvetica, sans-serif;
   white-space: nowrap; pointer-events: none;
 }
 .practice-demo-refresh .practice-chart-scroll.practice-show-measure-numbers .measure-annotation { top: 9px; }
 .practice-demo-refresh .practice-chart-scroll.practice-chart-all .measure-user-annotation {
   position: absolute; z-index: 2; top: 9px; right: 3px;
   display: block; max-width: 60%; overflow: hidden;
-  color: #b04438; font: 600 8px/1.1 system-ui,sans-serif;
+  color: #b04438; font: 600 8px/1.1 Arial, Helvetica, sans-serif;
   text-align: right; text-overflow: ellipsis; white-space: nowrap;
   pointer-events: none;
 }
@@ -484,13 +484,13 @@
   display: flex; align-items: center; justify-content: space-between;
   flex: 0 0 35px; min-width: 0; padding: 0 1px 0 3px;
 }
-.practice-demo-refresh .practice-demo-count strong { font: 700 9px system-ui,sans-serif; }
+.practice-demo-refresh .practice-demo-count strong { font: 700 9px Arial, Helvetica, sans-serif; }
 .practice-demo-refresh .practice-loop-count-actions { display: flex; flex-direction: column; justify-content: stretch; height: 100%; }
 .practice-demo-refresh .practice-loop-count-actions button {
   display: grid; place-items: center;
   min-width: 15px; height: 50%; padding: 0;
   border: 0; background: transparent; color: #154735;
-  font: 700 14px/1 system-ui,sans-serif;
+  font: 700 14px/1 Arial, Helvetica, sans-serif;
 }
 .practice-demo-refresh .practice-demo-loop-title {
   border: 0; padding: 0; background: transparent; text-align: left;
@@ -609,7 +609,7 @@
 .practice-demo-refresh .practice-demo-loop-rail .practice-demo-add-section {
   grid-column: auto;
   width: 100%; min-height: 32px; padding: 2px 0;
-  font: 700 9.5px/1.1 system-ui,sans-serif;
+  font: 700 9.5px/1.1 Arial, Helvetica, sans-serif;
   white-space: nowrap;
 }
 .practice-demo-refresh .practice-demo-loop-items {
@@ -643,7 +643,7 @@
   overflow: visible;
 }
 .practice-demo-refresh .practice-demo-count strong {
-  font: 700 9px/1 system-ui,sans-serif;
+  font: 700 9px/1 Arial, Helvetica, sans-serif;
   letter-spacing: -.3px;
 }
 .practice-demo-refresh .practice-loop-count-actions {
@@ -655,7 +655,7 @@
   box-sizing: border-box;
   min-width: 11px; width: 11px;
   min-height: 0; height: 50%;
-  font: 700 11px/1 system-ui,sans-serif;
+  font: 700 11px/1 Arial, Helvetica, sans-serif;
   display: flex; align-items: center; justify-content: center;
 }
 .practice-demo-refresh .practice-demo-loop.is-disabled {
@@ -695,7 +695,7 @@
   margin-left: auto; padding: 0;
   border: 1px solid #c4d6c2; border-radius: 7px;
   background: #e2ebdd; color: #1d533e;
-  font: 700 11px/1 system-ui,sans-serif;
+  font: 700 11px/1 Arial, Helvetica, sans-serif;
 }
 .practice-demo-refresh .practice-demo-session-row .practice-time-toggle:focus-visible {
   outline: 2px solid #1e6047; outline-offset: 2px;
@@ -778,7 +778,7 @@
   right: 23px;
   max-width: calc(100% - 28px);
   color: #a44b40;
-  font: 600 7.5px/1.1 system-ui, sans-serif;
+  font: 600 7.5px/1.1 Arial, Helvetica, sans-serif;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;

@@ -58,7 +58,7 @@ section.practice-player.practice-guided.practice-demo-refresh .routine-dock-top 
   border-radius: 8px;
   background: transparent;
   color: #235a45;
-  font: 700 12px/1.1 system-ui,sans-serif;
+  font: 700 12px/1.1 Arial, Helvetica, sans-serif;
   cursor: pointer;
 }
 section.practice-player.practice-guided.practice-demo-refresh .routine-dock-top .routine-compact-checks label:focus-within {
@@ -93,7 +93,7 @@ section.practice-player.practice-guided.practice-demo-refresh .routine-dock-top 
   padding: 0;
   background: transparent;
   color: #235a45;
-  font: 700 24px/1 system-ui,sans-serif;
+  font: 700 24px/1 Arial, Helvetica, sans-serif;
 }
 section.practice-player.practice-guided.practice-demo-refresh .routine-dock-top .routine-session-navigation button:last-child {
   border-right: 0;
@@ -151,7 +151,7 @@ section.practice-player.practice-guided.practice-demo-refresh .routine-dock-bott
   border: 0;
   background: #205a42;
   color: white;
-  font: 700 16px/1.1 Georgia,serif;
+  font: 700 16px/1.1 Cambria, Georgia, 'Times New Roman', serif;
   white-space: nowrap;
 }
 section.practice-player.practice-guided.practice-demo-refresh .routine-dock-bottom .practice-demo-session-actions .practice-demo-journal {

@@ -1,11 +1,11 @@
 @import '../components/PageAtmosphere.css';
 
 :root {
-  font-family: 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-ui-heading: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
+  --font-ui-heading: Cambria, Georgia, 'Times New Roman', serif;
   color: var(--ink);
   background: var(--page-bg);
-  --font-serif: 'Palatino Linotype', 'Book Antiqua', Georgia, 'Times New Roman', serif;
+  --font-serif: Cambria, Georgia, 'Times New Roman', serif;
   --cream: #fbf8f0;
   --paper: #fffefa;
   --page-bg: #eae7df;

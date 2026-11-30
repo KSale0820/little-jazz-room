@@ -18,7 +18,7 @@
   padding: 20px 18px 28px;
   background: #faf7f0;
   color: #214c3d;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
 }
 .routine-library *, .routine-library *::before, .routine-library *::after { box-sizing: border-box; }
 .routine-library button, .routine-library input, .routine-library select { font: inherit; }

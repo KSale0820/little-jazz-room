@@ -3,7 +3,7 @@
   background: #fff8ee;
   color: #1d2b26;
   padding: 20px 16px max(28px, env(safe-area-inset-bottom));
-  font-family: system-ui, -apple-system, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
 }
 .chart-builder-page button, .chart-builder-page input, .chart-builder-page select { font: inherit; }
 .chart-builder-page button { cursor: pointer; }
@@ -33,7 +33,7 @@
   padding:10px 12px; color:#1d2b26; background:#fffdf8; font-size:14px;
 }
 .chart-builder-key-head { display:flex; align-items:center; justify-content:space-between; gap:12px; margin:10px 0 7px; }
-.chart-builder-current-key { display:inline-block; margin-left:12px; font:700 25px Georgia,serif; color:#31503b; }
+.chart-builder-current-key { display:inline-block; margin-left:12px; font:700 25px Cambria, Georgia, 'Times New Roman', serif; color:#31503b; }
 .chart-builder-key-arrows { display:flex; gap:7px; }
 .chart-builder-key-arrows button { min-height:44px; min-width:48px; border:1px solid #d8d9cc; border-radius:10px;
   background:#fffdf8; color:#31503b; font-size:22px; }
@@ -69,7 +69,7 @@
 .chart-editor-chords { display:flex; align-items:start; justify-content:center; gap:4px; overflow-x:auto; padding:6px 1px; }
 .chart-editor-chord { flex:1 0 0; min-width:0; text-align:center; position:relative; }
 .chart-editor-chord input { width:100%; min-width:0; min-height:44px; padding:6px 3px; text-align:center;
-  font:700 17px Georgia,serif; border:1px solid transparent; border-radius:6px; background:transparent; color:#31503b; }
+  font:700 17px Cambria, Georgia, 'Times New Roman', serif; border:1px solid transparent; border-radius:6px; background:transparent; color:#31503b; }
 .chart-editor-chord input::placeholder { color:#aaa99c; font-size:13px; font-style:italic; font-weight:400; }
 .chart-editor-chord input.is-selected,.chart-editor-chord input:focus { background:#fff; border-color:#9bb18e; }
 .chart-editor-chord input[aria-invalid="true"] { border-color:#a84640; }
@@ -78,7 +78,7 @@
 .chart-builder-selection { margin:16px 0 0; padding:14px 12px; border:1px solid #d8dfcf; background:#f5f6ed; border-radius:13px; }
 .chart-builder-selection h3 { display:flex; justify-content:space-between; align-items:center;
   font:700 16px var(--font-ui-heading); color:#31503b; margin:0 0 13px; }
-.chart-builder-selection h3 span { font:500 11px system-ui,sans-serif; color:#718275; }
+.chart-builder-selection h3 span { font:500 11px Arial, Helvetica, sans-serif; color:#718275; }
 .chart-builder-tools { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; }
 .chart-builder-tools button,.chart-builder-measure-actions button,.chart-builder-add-row button {
   min-width:0; min-height:44px; border:1px solid #b9c8b4; border-radius:9px;
@@ -103,7 +103,7 @@
 .chart-builder-footer button { flex:1; }
 .chart-library-create { width:100%; margin:4px 0 20px; }
 .chart-builder-section-title { display:flex; gap:9px; align-items:center; margin-top:25px; }
-.chart-builder-section-title span { font:600 11px system-ui,sans-serif; padding:3px 7px; border-radius:30px; background:#e8eddf; }
+.chart-builder-section-title span { font:600 11px Arial, Helvetica, sans-serif; padding:3px 7px; border-radius:30px; background:#e8eddf; }
 .chart-library-card { padding:14px; margin:11px 0; border:1px solid #dfe0d2; border-radius:12px; background:#fffdf7; }
 .chart-library-card h3 { margin:0; font:700 17px var(--font-ui-heading); color:#31503b; }
 .chart-library-card p { margin:6px 0 0; color:#6c7b71; font-size:12px; }
@@ -151,7 +151,7 @@
 .chart-builder-accidental-actions > span { color:#6a786b; font-size:11px; font-weight:650; margin-right:4px; }
 .chart-builder-accidental-actions button { display:flex; align-items:center; justify-content:center; gap:7px; min-width:75px; min-height:44px;
   border:1px solid #b9c8b4; background:#fffdf8; border-radius:9px; color:#31503b; font-size:20px; font-weight:700; }
-.chart-builder-accidental-actions button span { font:650 11px system-ui,sans-serif; }
+.chart-builder-accidental-actions button span { font:650 11px Arial, Helvetica, sans-serif; }
 @media (min-width:560px) {
  .chart-editor-row { grid-template-columns:repeat(2,minmax(0,1fr)); }
  .chart-editor-row .chart-editor-measure:nth-child(2) { border-right:0; }
@@ -179,7 +179,7 @@
 .chart-editor-section-label {
   display:inline-flex; justify-content:center; align-items:center;
   min-width:20px; min-height:19px; padding:1px 5px; border-radius:5px;
-  background:#f6ded9; color:#ae4944; font:750 11px Georgia,serif;
+  background:#f6ded9; color:#ae4944; font:750 11px Cambria, Georgia, 'Times New Roman', serif;
 }
 .chart-editor-annotation { flex-basis:100%; }
 .chart-builder-selection {
@@ -197,13 +197,13 @@
   display:inline-flex; justify-content:center; align-items:center;
   min-width:0; height:43px; padding:0 1px;
   border:1px solid #8ca783; border-radius:7px;
-  background:#d4e2c7; color:#244d36; font:750 10px/1 system-ui,sans-serif;
+  background:#d4e2c7; color:#244d36; font:750 10px/1 Arial, Helvetica, sans-serif;
 }
 .chart-builder-toolbar button:first-child,.chart-builder-toolbar button:nth-child(2) {
-  font:750 22px/1 Georgia,serif;
+  font:750 22px/1 Cambria, Georgia, 'Times New Roman', serif;
 }
 .chart-builder-toolbar button.is-red {color:#a7423f;}
-.chart-builder-toolbar button:last-child {font:750 25px/1 system-ui,sans-serif;}
+.chart-builder-toolbar button:last-child {font:750 25px/1 Arial, Helvetica, sans-serif;}
 .chart-builder-toolbar button svg { width:18px; height:18px; }
 .chart-builder-toolbar button:disabled {opacity:.28;}
 .chart-builder-section-tools {
@@ -225,7 +225,7 @@
 }
 .chart-builder-time-field legend {
   float:none; padding:0; margin:0 0 6px;
-  color:#31503b; font:750 11px system-ui,sans-serif;
+  color:#31503b; font:750 11px Arial, Helvetica, sans-serif;
 }
 .chart-meter-fraction {
   width:66px; display:flex; flex-direction:column; align-items:stretch;
@@ -235,7 +235,7 @@
 .chart-meter-fraction input {
   width:100%; min-height:43px; height:43px;
   padding:6px; text-align:center; border:0; border-radius:0;
-  background:transparent; font:700 18px Georgia,serif; color:#31503b;
+  background:transparent; font:700 18px Cambria, Georgia, 'Times New Roman', serif; color:#31503b;
   -webkit-appearance:none; appearance:none;
 }
 .chart-meter-rule {

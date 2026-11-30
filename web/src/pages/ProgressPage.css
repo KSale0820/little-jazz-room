@@ -3,8 +3,8 @@
   --pr-ink: #1d372a;
   --pr-muted: #647368;
   --pr-border: #e5ded3;
-  --pr-sans: 'Segoe UI', Arial, sans-serif;
-  --pr-serif: 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  --pr-sans: Arial, Helvetica, sans-serif;
+  --pr-serif: Cambria, Georgia, 'Times New Roman', serif;
   min-height: 100%;
   width: 100%;
   padding: 16px 16px calc(84px + env(safe-area-inset-bottom));

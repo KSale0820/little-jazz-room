@@ -7,7 +7,7 @@
   gap: 8px;
   margin: 0 0 5px;
   color: #64756a;
-  font: 600 12px/1.35 system-ui, sans-serif;
+  font: 600 12px/1.35 Arial, Helvetica, sans-serif;
 }
 .practice-guided .practice-routine-overview-bar button {
   min-height: 36px;
@@ -17,7 +17,7 @@
   border-radius: 10px;
   background: #f9f8f1;
   color: #245543;
-  font: 700 12px/1.2 system-ui, sans-serif;
+  font: 700 12px/1.2 Arial, Helvetica, sans-serif;
 }
 .practice-guided .practice-guided-progress { margin-bottom: 8px; }
 .practice-guided .practice-routine-outcome {
@@ -38,7 +38,7 @@
   border-radius: 11px;
   background: #faf9f3;
   color: #234e41;
-  font: 700 12px/1.2 system-ui, sans-serif;
+  font: 700 12px/1.2 Arial, Helvetica, sans-serif;
 }
 .practice-guided .practice-routine-outcome > button.selected {
   background: #225b47;
@@ -116,10 +116,10 @@
   background: #fbf8ef;
   color: #183c31;
   box-shadow: 0 -8px 32px rgb(0 0 0 / 15%);
-  font: 13px/1.45 system-ui, sans-serif;
+  font: 13px/1.45 Arial, Helvetica, sans-serif;
 }
 .routine-class-dialog header { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
-.routine-class-dialog h2 { font: 700 22px/1.15 Georgia, serif; margin: 0 0 8px; }
+.routine-class-dialog h2 { font: 700 22px/1.15 Cambria, Georgia, 'Times New Roman', serif; margin: 0 0 8px; }
 .routine-class-dialog header button {
   flex: none;
   width: 38px;
@@ -157,7 +157,7 @@
   font-weight: 700;
 }
 .routine-class-step-name { min-width: 0; flex: 1; display: grid; gap: 2px; }
-.routine-class-step-name strong { font: 700 12px/1.2 system-ui, sans-serif; }
+.routine-class-step-name strong { font: 700 12px/1.2 Arial, Helvetica, sans-serif; }
 .routine-class-step-name small { color: #637469; font-size: 10px; }
 .routine-class-step-status { color: #225b47; font-size: 10px; font-weight: 700; white-space: nowrap; }
 .routine-class-change-summary {
@@ -180,7 +180,7 @@
   padding: 8px 10px;
   background: #fffdf7;
   color: #183c31;
-  font: 14px system-ui, sans-serif;
+  font: 14px Arial, Helvetica, sans-serif;
 }
 .routine-class-primary, .routine-class-secondary, .routine-class-link {
   display: block;
@@ -188,7 +188,7 @@
   width: 100%;
   margin-top: 8px;
   border-radius: 10px;
-  font: 700 13px system-ui, sans-serif;
+  font: 700 13px Arial, Helvetica, sans-serif;
 }
 .routine-class-primary { border: 1px solid #205b45; background: #205b45; color: white; }
 .routine-class-primary:disabled { opacity: .45; }

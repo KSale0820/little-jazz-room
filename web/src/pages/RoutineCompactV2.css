@@ -28,7 +28,7 @@
   text-overflow: ellipsis;
 }
 .practice-player.practice-guided .routine-step-trigger-icon {
-  font: 700 18px/1 system-ui,sans-serif;
+  font: 700 18px/1 Arial, Helvetica, sans-serif;
   color: #2c604c;
   flex: none;
 }
@@ -57,7 +57,7 @@
   background: #edf3e9;
   color: #205840;
   white-space: nowrap;
-  font: 700 11px/1.2 system-ui,sans-serif;
+  font: 700 11px/1.2 Arial, Helvetica, sans-serif;
   cursor: pointer;
 }
 .practice-player.practice-guided .routine-context-action {
@@ -168,7 +168,7 @@ section.practice-player.practice-guided.practice-demo-refresh.practice-instructi
   background: #faf9f3;
   color: #245640;
   white-space: nowrap;
-  font: 700 11px system-ui,sans-serif;
+  font: 700 11px Arial, Helvetica, sans-serif;
 }
 .practice-player.practice-guided .routine-compact-checks input {
   width: 15px;
@@ -178,7 +178,7 @@ section.practice-player.practice-guided.practice-demo-refresh.practice-instructi
 }
 .practice-player.practice-guided .routine-compact-state {
   color: #68786e;
-  font: 600 10px/1.2 system-ui,sans-serif;
+  font: 600 10px/1.2 Arial, Helvetica, sans-serif;
   white-space: nowrap;
 }
 /* Routine footer: timer on top and (Prev, Next) directly left of Finish.
@@ -226,7 +226,7 @@ section.practice-player.practice-guided.practice-demo-refresh .practice-demo-ses
   border-right: 1px solid #c9d9c5;
   background: #edf3e7;
   color: #245943;
-  font: 700 24px/1 system-ui,sans-serif;
+  font: 700 24px/1 Arial, Helvetica, sans-serif;
 }
 .practice-player.practice-guided .routine-session-navigation button:disabled {
   opacity: .35;
@@ -243,7 +243,7 @@ section.practice-player.practice-guided.practice-demo-refresh .practice-demo-ses
   border: 0;
   border-radius: 0;
   padding: 4px 7px;
-  font: 700 clamp(10px,3.1vw,13px)/1.2 Georgia,serif;
+  font: 700 clamp(10px,3.1vw,13px)/1.2 Cambria, Georgia, 'Times New Roman', serif;
 }
 section.practice-player.practice-guided.practice-demo-refresh .practice-demo-session-actions .practice-demo-journal {
   width: 40px;

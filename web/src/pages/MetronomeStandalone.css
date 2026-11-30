@@ -49,7 +49,7 @@
   border-radius: 8px;
   background: transparent;
   color: #1a4d3b;
-  font: 400 39px/.85 Georgia, serif;
+  font: 400 39px/.85 Cambria, Georgia, 'Times New Roman', serif;
 }
 .practice-metronome-page-surface .practice-metronome-page-spacer {
   display: block;
@@ -128,7 +128,7 @@
   border-radius: 12px;
   background: #20583f;
   color: #fffdf6;
-  font: 700 17px/1.2 Georgia, serif;
+  font: 700 17px/1.2 Cambria, Georgia, 'Times New Roman', serif;
 }
 .practice-metronome-page-surface .practice-metronome-page-start[aria-pressed="true"] {
   background: #245a42;
@@ -145,7 +145,7 @@
   border-radius: 12px;
   background: #eaf2e5;
   color: #245540;
-  font: 700 15px/1.2 Georgia, serif;
+  font: 700 15px/1.2 Cambria, Georgia, 'Times New Roman', serif;
 }
 .practice-metronome-page-surface .practice-metronome-page-start:focus-visible,
 .practice-metronome-page-surface .practice-metronome-page-return:focus-visible {

@@ -17,7 +17,7 @@
   padding: 8px 13px max(100px, env(safe-area-inset-bottom));
   background: var(--color-bg);
   color: var(--color-text);
-  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
 }
 .ajr-page *, .ajr-page *::before, .ajr-page *::after { box-sizing: border-box; }
 .ajr-page button { cursor: pointer; font-family: inherit; }
@@ -51,7 +51,7 @@
   letter-spacing: -.025em; line-height: 1.15;
 }
 .ajr-title-note {
-  color: #ad7a66; font-family: Georgia, serif; font-weight: 700;
+  color: #ad7a66; font-family: Cambria, Georgia, 'Times New Roman', serif; font-weight: 700;
   font-size: .78em; transform: rotate(-9deg); line-height: 1.2;
 }
 .ajr-title-note:last-child { transform: rotate(9deg); }
@@ -427,7 +427,7 @@ html[data-theme='dark'] .ajr-cat-poses button[aria-pressed='true'] {
 .ajr-top strong {
   color: #fff9e8;
   font-size: clamp(16px, 4.8vw, 21px);
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: Cambria, Georgia, 'Times New Roman', serif;
   font-weight: 780;
   text-shadow: 1px 2px 0 #173c2a;
   letter-spacing: .015em;
@@ -446,7 +446,7 @@ html[data-theme='dark'] .ajr-cat-poses button[aria-pressed='true'] {
 .ajr-intro h1 {
   color: #1f5437;
   gap: 7px;
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: Cambria, Georgia, 'Times New Roman', serif;
   font-size: clamp(20px, 6.1vw, 30px);
   font-weight: 800;
   text-shadow: 0 1px #fff;
@@ -571,7 +571,7 @@ html[data-theme='dark'] .ajr-cat-poses button[aria-pressed='true'] {
   color: #255b3d;
 }
 .ajr-section-icon { font-size: 20px; line-height: 1; color: #367746; }
-.ajr-section-label { flex: 0 0 auto; font-weight: 800; font-family: Georgia, 'Times New Roman', serif; }
+.ajr-section-label { flex: 0 0 auto; font-weight: 800; font-family: Cambria, Georgia, 'Times New Roman', serif; }
 .ajr-section-rule {
   flex: 1; height: 9px; min-width: 16px;
   background: url('/achievements/ui/divider-leaf.png') right center / auto 9px no-repeat,
@@ -813,7 +813,7 @@ html[data-theme='dark'] .ajr-page .ajr-achievement-info p { color:#55483d; }
 }
 .ajr-section-icon { font-size: 16px; }
 .ajr-section-next .ajr-section-label {
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: Cambria, Georgia, 'Times New Roman', serif;
   font-size: 16px;
   padding: 5px 17px 6px 11px;
   border-radius: 3px;

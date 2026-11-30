@@ -54,7 +54,7 @@
   display: block;
   min-width: 0;
   color: #275640;
-  font: 700 13px/1.3 system-ui, sans-serif;
+  font: 700 13px/1.3 Arial, Helvetica, sans-serif;
   white-space: normal;
 }
 /* Only one exercise name: remove repetition from the generic guided lesson. */
@@ -140,7 +140,7 @@ section.practice-player.practice-guided.practice-demo-refresh .practice-demo-ses
   height: 15px;
 }
 section.practice-player.practice-guided.practice-demo-refresh .practice-demo-session-row .practice-time-badge > strong {
-  font: 700 11px/1.2 system-ui, sans-serif;
+  font: 700 11px/1.2 Arial, Helvetica, sans-serif;
   letter-spacing: -.3px;
   overflow: visible;
 }
@@ -177,7 +177,7 @@ section.practice-player.practice-guided.practice-demo-refresh .practice-demo-ses
   min-height: 48px;
   padding: 3px 5px;
   border-radius: 0;
-  font: 700 12px/1.1 Georgia, serif;
+  font: 700 12px/1.1 Cambria, Georgia, 'Times New Roman', serif;
   white-space: nowrap;
 }
 section.practice-player.practice-guided.practice-demo-refresh .practice-demo-session-actions .practice-demo-journal {

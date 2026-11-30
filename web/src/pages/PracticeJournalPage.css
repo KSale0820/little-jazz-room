@@ -1,4 +1,4 @@
-.pj-page { --pj-ink:#283c2e; --pj-sage:#557a58; box-sizing:border-box; min-height:100%; padding:20px 16px calc(98px + env(safe-area-inset-bottom)); background:#fff9f1; color:var(--pj-ink); --pj-font:'Segoe UI','Helvetica Neue',Arial,sans-serif; font-family:var(--pj-font); }
+.pj-page { --pj-ink:#283c2e; --pj-sage:#557a58; box-sizing:border-box; min-height:100%; padding:20px 16px calc(98px + env(safe-area-inset-bottom)); background:#fff9f1; color:var(--pj-ink); --pj-font:Arial, Helvetica, sans-serif; font-family:var(--pj-font); }
 .pj-page *, .pj-page *::before, .pj-page *::after { box-sizing:border-box; }
 .pj-page button { cursor:pointer; }
 .pj-page button:focus-visible,.pj-page input:focus-visible,.pj-page textarea:focus-visible,.pj-page select:focus-visible { outline:2px solid #8a9c62; outline-offset:2px; }
