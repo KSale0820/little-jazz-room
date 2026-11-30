@@ -1,7 +1,7 @@
 .demo-page { padding: 42px 18px 24px; color: #1d2b26; background: #fff8ee; min-height: 100%; }
 .demo-header { display: flex; align-items: start; justify-content: space-between; gap: 14px; margin: 0 0 22px; }
 .demo-heading { font: 700 clamp(27px, 7vw, 34px)/1.13 Cambria, Georgia, 'Times New Roman', serif; color: #31503b; }
-.demo-eyebrow { font: 700 10px/1.4 Arial, Helvetica, sans-serif; letter-spacing: .12em; color: #8d866c; text-transform: uppercase; margin-bottom: 6px; }
+.demo-eyebrow { font: 700 10px/1.4 system-ui, sans-serif; letter-spacing: .12em; color: #8d866c; text-transform: uppercase; margin-bottom: 6px; }
 .demo-subtitle { font-size: 12px; color: #69776b; margin-top: 6px; line-height: 1.5; }
 .demo-link { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 14px; border: 1px solid #d1d8cc; border-radius: 12px; background: #fffcf6; color: #31503b; text-decoration: none; font-size: 12px; font-weight: 700; }
 .demo-link:focus-visible,.demo-card:focus-visible,.demo-row:focus-visible,.demo-primary:focus-visible { outline: 3px solid #cda953; outline-offset: 3px; }

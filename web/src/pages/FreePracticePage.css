@@ -23,7 +23,7 @@
   border-radius: 9px;
   background: #fffdf7;
   color: #17563e;
-  font: 700 12px/1.1 Arial, Helvetica, sans-serif;
+  font: 700 12px/1.1 system-ui, sans-serif;
   white-space: nowrap;
 }
 .fp-blank-content {
@@ -49,7 +49,7 @@
 .fp-blank-content p {
   max-width: 260px;
   margin: 0 auto 21px;
-  font: 400 12px/1.5 Arial, Helvetica, sans-serif;
+  font: 400 12px/1.5 system-ui, sans-serif;
   color: #64776c;
 }
 .fp-add-primary, .fp-add-secondary {
@@ -59,7 +59,7 @@
   margin: 0 0 8px;
   border: 1px solid #286f55;
   border-radius: 9px;
-  font: 700 13px/1.2 Arial, Helvetica, sans-serif;
+  font: 700 13px/1.2 system-ui, sans-serif;
 }
 .fp-add-primary { color: #fff; background: var(--fp-green); }
 .fp-add-secondary { color: var(--fp-green); background: #fffdf8; }
@@ -126,7 +126,7 @@
   min-width: 0;
   gap: 3px;
   color: #184c39;
-  font: 700 clamp(10px, 3vw, 13px)/1 Arial, Helvetica, sans-serif;
+  font: 700 clamp(10px, 3vw, 13px)/1 system-ui, sans-serif;
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
@@ -175,7 +175,7 @@
   border-radius: 11px;
   background: #f0f6ed;
   color: #17563e;
-  font: 700 13px/1.2 Arial, Helvetica, sans-serif;
+  font: 700 13px/1.2 system-ui, sans-serif;
 }
 .fp-start-timer svg { width: 19px; height: 19px; }
 .practice-free-session button:focus-visible,
@@ -223,7 +223,7 @@
   border: 0;
   background: transparent;
   color: #174936;
-  font: 500 27px/1 Arial, Helvetica, sans-serif;
+  font: 500 27px/1 system-ui, sans-serif;
 }
 .fp-picker-tabs {
   display: grid;
@@ -248,7 +248,7 @@
   border: 0;
   background: #fffdf8;
   color: #164b37;
-  font: 700 13px/1.2 Arial, Helvetica, sans-serif;
+  font: 700 13px/1.2 system-ui,sans-serif;
   text-align: center;
   white-space: nowrap;
 }
@@ -263,7 +263,7 @@
   border-radius: 9px;
   background: #fffdf8;
   color: #1b4132;
-  font: 400 14px Arial, Helvetica, sans-serif;
+  font: 400 14px system-ui,sans-serif;
 }
 .fp-picker-list {
   flex: 1 1 auto;
@@ -291,10 +291,10 @@
 .fp-picker-list > button:last-child { border-bottom: 0; }
 .fp-picker-list strong,
 .fp-picker-list small { display: block; }
-.fp-picker-list strong { font: 700 13px/1.2 Arial, Helvetica, sans-serif; }
-.fp-picker-list small { margin-top: 3px; font: 400 11px/1.3 Arial, Helvetica, sans-serif; color: #66776b; }
+.fp-picker-list strong { font: 700 13px/1.2 system-ui,sans-serif; }
+.fp-picker-list small { margin-top: 3px; font: 400 11px/1.3 system-ui,sans-serif; color: #66776b; }
 .fp-picker-list > button > span:last-child { font-size: 19px; }
-.fp-picker-list > p { margin: 20px; font: 400 13px Arial, Helvetica, sans-serif; }
+.fp-picker-list > p { margin: 20px; font: 400 13px system-ui,sans-serif; }
 .fp-create-choice {
   flex: 0 0 auto;
   width: 100%;
@@ -304,13 +304,13 @@
   border-radius: 10px;
   background: #fffdf8;
   color: #17563e;
-  font: 700 13px Arial, Helvetica, sans-serif;
+  font: 700 13px system-ui,sans-serif;
 }
 .fp-picker-help {
   flex: 0 0 auto;
   margin: 9px 3px 0;
   color: #69766c;
-  font: 400 10px/1.45 Arial, Helvetica, sans-serif;
+  font: 400 10px/1.45 system-ui,sans-serif;
 }
 .fp-redesign-complete {
   display: flex;

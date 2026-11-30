@@ -10,7 +10,7 @@
   padding: 20px 19px max(22px, env(safe-area-inset-bottom));
   border: 1px solid #bbcebd; border-radius: 23px 23px 0 0;
   box-shadow: 0 -10px 30px #0d382b22;
-  background: #fffcf4; color: #1a4d3b; font: 13px/1.4 Arial, Helvetica, sans-serif;
+  background: #fffcf4; color: #1a4d3b; font: 13px/1.4 system-ui, sans-serif;
 }
 .practice-feature-sheet header { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 9px; }
 .practice-feature-sheet h2 { font: 700 25px/1.15 Cambria, Georgia, 'Times New Roman', serif; margin: 0; }
@@ -20,7 +20,7 @@
 .practice-feature-sheet textarea, .practice-feature-sheet input {
   box-sizing: border-box; width: 100%; min-width: 0; padding: 11px;
   border: 1px solid #b9cebd; border-radius: 10px;
-  background: #fffdf8; color: #153c33; font: 14px/1.45 Arial, Helvetica, sans-serif;
+  background: #fffdf8; color: #153c33; font: 14px/1.45 system-ui,sans-serif;
 }
 .practice-feature-sheet textarea { display: block; resize: vertical; }
 .practice-feature-fieldline { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
@@ -40,7 +40,7 @@
 .practice-note-inline-preview { color: #bb493e; font-weight: 700; }
 .practice-note-bubble-preview { color: #b7493d; }
 .practice-feature-actions { display: flex; justify-content: flex-end; gap: 8px; margin: 16px 0; }
-.practice-feature-actions button { min-height: 43px; padding: 8px 12px; border: 1px solid #9bb7a5; border-radius: 10px; background: #fffdf7; color: #1a4d3b; font: 700 12px Arial, Helvetica, sans-serif; }
+.practice-feature-actions button { min-height: 43px; padding: 8px 12px; border: 1px solid #9bb7a5; border-radius: 10px; background: #fffdf7; color: #1a4d3b; font: 700 12px system-ui,sans-serif; }
 .practice-feature-actions .practice-feature-primary { color: #fff; background: #1d523d; border-color: #1d523d; }
 .practice-feature-actions .practice-feature-primary:disabled { opacity: .4; cursor: not-allowed; }
 .practice-feature-actions .practice-feature-danger { color: #a24136; border-color: #d6aea8; margin-right: auto; }

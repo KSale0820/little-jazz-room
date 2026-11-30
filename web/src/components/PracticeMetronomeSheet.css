@@ -8,7 +8,7 @@
   border: 1px solid #b9cbb9; border-radius: 23px 23px 0 0;
   background: #fffcf4; color: #1a4d3b;
   box-shadow: 0 -10px 35px #143d352a;
-  font: 13px/1.4 Arial, Helvetica, sans-serif;
+  font: 13px/1.4 system-ui,sans-serif;
 }
 .practice-metronome-sheet header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
 .practice-metronome-sheet h2 { margin:0; font: 700 26px Cambria, Georgia, 'Times New Roman', serif; }
@@ -23,11 +23,11 @@
 .practice-metronome-tempo >div { display:flex; align-items:center; justify-content:center; gap:17px; }
 .practice-metronome-tempo >div button { width:44px; height:44px; border:1px solid #abc6b4; border-radius:12px; background:#fffdf7; color:#245942; font-size:24px; }
 .practice-metronome-tempo strong { min-width:145px; font:700 40px Cambria, Georgia, 'Times New Roman', serif; }
-.practice-metronome-tempo small { display:block; font:600 11px Arial, Helvetica, sans-serif; }
+.practice-metronome-tempo small { display:block; font:600 11px system-ui,sans-serif; }
 .practice-metronome-tempo input { width:100%; accent-color:#1e6047; }
 .practice-metronome-tap { width:100%; padding:10px; border:1px solid #a4c5ad; border-radius:10px; background:#f5f8ef; color:#21533e; font-weight:700; }
 .practice-metronome-field { padding:14px 0; border-top:1px solid #dce5d8; }
-.practice-metronome-field h3 { margin:0 0 10px; font:700 14px Arial, Helvetica, sans-serif; }
+.practice-metronome-field h3 { margin:0 0 10px; font:700 14px system-ui,sans-serif; }
 .practice-metronome-pills { display:flex; gap:7px; flex-wrap:wrap; }
 .practice-metronome-pills button { flex:1 1 auto; min-height:38px; border:1px solid #b7cbb7; border-radius:10px; background:#fffdf7; color:#24533f; padding:6px 11px; font-weight:700; }
 .practice-metronome-pills button[aria-pressed=true] { background:#245c44; color:#fff; }
@@ -59,12 +59,12 @@
 .practice-metronome-piece-meter span {
   margin-left: 8px;
   color: #637a6b;
-  font: 600 11px Arial, Helvetica, sans-serif;
+  font: 600 11px system-ui,sans-serif;
 }
 .practice-metronome-help {
   margin: 0 0 10px;
   color: #617668;
-  font: 12px/1.45 Arial, Helvetica, sans-serif;
+  font: 12px/1.45 system-ui,sans-serif;
 }
 .practice-metronome-pills button {
   min-width: 37px;

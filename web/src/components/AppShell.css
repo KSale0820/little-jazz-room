@@ -225,7 +225,7 @@
   color: var(--ink, #243a31);
   background: #e7efe6;
   border-bottom: 1px solid #b7cabb;
-  font: 13px/1.35 Arial, Helvetica, sans-serif;
+  font: 13px/1.35 system-ui, sans-serif;
 }
 .demo-user-banner span { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; }
 .demo-user-banner small { font-size: 11px; opacity: .8; }

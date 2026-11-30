@@ -1,4 +1,4 @@
-.pd-page { min-height: 100%; padding: 24px 16px 112px; background: #fff8ef; color: #21392d; font-family: Arial, Helvetica, sans-serif; }
+.pd-page { min-height: 100%; padding: 24px 16px 112px; background: #fff8ef; color: #21392d; font-family: system-ui, sans-serif; }
 .pd-page * { box-sizing: border-box; }
 .pd-header { display:flex; align-items:center; gap:13px; padding: 3px 2px 16px; }
 .pd-back { width:43px; height:43px; flex:none; background:#fffdf8; border:1px solid #dfe2d6; border-radius:50%; color:#24553d; font-size:29px; line-height:1; }
@@ -48,6 +48,6 @@
 @media(max-width:380px) { .pd-page{padding:20px 12px 100px;} .pd-day{height:34px;} }
 /* Shared navigation for the three saved practice information types. */
 .pd-journal-sections { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 4px; margin: 0 0 16px; padding: 4px; border-radius: 14px; background: #f0eee6; }
-.pd-journal-sections button { min-width: 0; min-height: 39px; padding: 8px 4px; border: 0; border-radius: 11px; background: transparent; color: #5b6b5e; font: 600 12px/1.2 Arial, Helvetica, sans-serif; }
+.pd-journal-sections button { min-width: 0; min-height: 39px; padding: 8px 4px; border: 0; border-radius: 11px; background: transparent; color: #5b6b5e; font: 600 12px/1.2 system-ui, sans-serif; }
 .pd-journal-sections button.is-active { color: #fffdf7; background: #295e44; }
 .pd-page button:focus-visible { outline: 3px solid #bca25e; outline-offset: 2px; }

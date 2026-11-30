@@ -17,7 +17,7 @@
   padding: 8px 13px max(100px, env(safe-area-inset-bottom));
   background: var(--color-bg);
   color: var(--color-text);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
 }
 .ajr-page *, .ajr-page *::before, .ajr-page *::after { box-sizing: border-box; }
 .ajr-page button { cursor: pointer; font-family: inherit; }

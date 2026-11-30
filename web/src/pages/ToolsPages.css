@@ -188,7 +188,7 @@
 }
 .tuner-measurements span {
   margin-top: 2px;
-  font: 400 12px/1.25 Arial, Helvetica, sans-serif;
+  font: 400 12px/1.25 system-ui, sans-serif;
   color: var(--tool-muted);
 }
 .tuner-mic {
@@ -232,7 +232,7 @@
   font: 700 18px/1.05 Cambria, Georgia, 'Times New Roman', serif;
   color: var(--tool-ink);
 }
-.tuner-reference small { font: 400 12px/1.3 Arial, Helvetica, sans-serif; color: var(--tool-muted); }
+.tuner-reference small { font: 400 12px/1.3 system-ui, sans-serif; color: var(--tool-muted); }
 .tuner-reference-play {
   width: 50px;
   height: 50px;
@@ -564,7 +564,7 @@
   color: #234a3a;
   border-radius: 12px;
   padding: 6px 11px;
-  font: 650 12px/1.25 Arial, Helvetica, sans-serif;
+  font: 650 12px/1.25 system-ui, sans-serif;
   min-height: 36px;
 }
 .tuner-trail-panel {
@@ -600,7 +600,7 @@
   position: absolute;
   right: 0;
   color: #607268;
-  font: 600 11px/1 Arial, Helvetica, sans-serif;
+  font: 600 11px/1 system-ui, sans-serif;
 }
 .tuner-trail-high { top: 5px; }
 .tuner-trail-low { bottom: 5px; }
@@ -609,7 +609,7 @@
   justify-content: space-between;
   margin-top: 0;
   color: #777d73;
-  font: 11px/1.2 Arial, Helvetica, sans-serif;
+  font: 11px/1.2 system-ui, sans-serif;
 }
 @media (max-height: 720px) and (max-width: 899px) {
   .tuner-trail-panel { margin-top: 5px; padding: 6px 9px 5px; }

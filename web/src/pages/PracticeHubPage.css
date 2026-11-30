@@ -26,7 +26,7 @@
 .p01-intro {
   margin: 7px 0 0;
   color: #5b665e;
-  font: 400 12px/1.4 Arial, Helvetica, sans-serif;
+  font: 400 12px/1.4 system-ui, sans-serif;
 }
 .p01-actions { display: grid; gap: 10px; }
 .p01-action {
@@ -68,7 +68,7 @@
 .p01-action-secondary .p01-action-copy strong { font-size: 17px; }
 .p01-action-copy small {
   color: #56665a;
-  font: 400 11px/1.35 Arial, Helvetica, sans-serif;
+  font: 400 11px/1.35 system-ui, sans-serif;
 }
 .p01-action-primary .p01-action-copy small { color: #ebede6; }
 .p01-action-primary img {
@@ -129,7 +129,7 @@
   font: 700 18px/1.1 var(--font-ui-heading);
 }
 .p01-continue-copy small {
-  font: 400 11px/1.3 Arial, Helvetica, sans-serif;
+  font: 400 11px/1.3 system-ui, sans-serif;
   color: #526256;
   overflow: hidden;
   white-space: nowrap;
@@ -194,7 +194,7 @@
   gap: 10px;
   margin-bottom: 9px;
   color: var(--p01-green);
-  font: 600 12px/1.25 Arial, Helvetica, sans-serif;
+  font: 600 12px/1.25 system-ui, sans-serif;
 }
 .p01-daily-header strong { font-weight: 700; font-variant-numeric: tabular-nums; }
 .p01-daily-track {
@@ -258,7 +258,7 @@
 
 /* Functional goal controls retain the class-demo palette. */
 .p01-daily-header { flex-wrap: wrap; }
-.p01-goal-edit { min-height: 32px; padding: 4px 8px; border: 1px solid #d4dacf; border-radius: 7px; color: var(--p01-green); background: #fffdf8; font: 600 12px Arial, Helvetica, sans-serif; }
-.p01-goal-form { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; font: 12px Arial, Helvetica, sans-serif; }
+.p01-goal-edit { min-height: 32px; padding: 4px 8px; border: 1px solid #d4dacf; border-radius: 7px; color: var(--p01-green); background: #fffdf8; font: 600 12px system-ui, sans-serif; }
+.p01-goal-form { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; font: 12px system-ui, sans-serif; }
 .p01-goal-form input { width: 76px; min-height: 40px; padding: 5px 8px; border: 1px solid #bbc7b9; border-radius: 7px; }
 .p01-goal-form button { min-height: 40px; padding: 6px 11px; border: 1px solid #cdd8cc; border-radius: 7px; background: #fffdf8; color: var(--p01-green); }
